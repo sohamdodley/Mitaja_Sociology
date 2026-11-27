@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mitaja Chakraborty | Sociologist</title>
+  <meta name="description" content="Sociologist working on gendered labour, precarity, and institutional life in South Asia. Research, publications, and academic profile of Mitaja Chakraborty.">
+  <meta property="og:title" content="Mitaja Chakraborty | Sociologist">
+  <meta property="og:description" content="Gendered labour, precarity, and institutional life in South Asia.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-alt: #f5f5f5;
+      --text: #1a1a1a;
+      --text-muted: #555555;
+      --border: #e0e0e0;
+      --accent: #222222;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    nav {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .site-name { font-weight: 700; font-size: 1.05rem; letter-spacing: -0.02em; }
+    .nav-links { display: flex; gap: 1.25rem; list-style: none; flex-wrap: wrap; }
+    .nav-links a { color: var(--text-muted); font-size: 0.9rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--text); }
+    .container { max-width: 900px; margin: 0 auto; padding: 0 1.25rem; }
+    .hero {
+      padding: 3.5rem 0 2.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.75rem;
+    }
+    .profile-img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--border);
+      background: var(--bg-alt);
+      flex-shrink: 0;
+    }
+    .profile-fallback {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 2px solid var(--border);
+      background: var(--bg-alt);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.75rem;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+    .hero h1 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.5rem;
+    }
+    .hero .tagline {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      margin-bottom: 1.25rem;
+      max-width: 640px;
+    }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem 1.5rem;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+    .contact-row a { color: var(--text); font-weight: 500; }
+    section {
+      padding: 2.75rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    section:last-of-type { border-bottom: none; }
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.35rem;
+      color: var(--text);
+    }
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+    .meta {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 0.6rem;
+    }
+    .entry {
+      margin-bottom: 1.6rem;
+    }
+    .entry:last-child { margin-bottom: 0; }
+    .entry p, .entry ul {
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+    .entry ul {
+      padding-left: 1.2rem;
+      margin-top: 0.4rem;
+    }
+    .entry li { margin-bottom: 0.3rem; }
+    .pub-list, .talk-list, .award-list {
+      list-style: none;
+      padding: 0;
+    }
+    .pub-list li, .talk-list li, .award-list li {
+      margin-bottom: 1rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+    .pub-list li:last-child,
+    .talk-list li:last-child,
+    .award-list li:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    .label {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+    }
+    .interests {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .interest-tag {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+    }
+    footer {
+      padding: 2rem 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 1.75rem; }
+      .hero-inner { flex-direction: column; align-items: flex-start; }
+      .profile-img, .profile-fallback { width: 110px; height: 110px; }
+      .nav-links { gap: 0.9rem; }
+      section { padding: 2.25rem 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="site-name">Mitaja Chakraborty</div>
+      <ul class="nav-links">
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#talks">Talks</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <img src="profile.jpeg" alt="Mitaja Chakraborty" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="profile-fallback" style="display:none;" aria-hidden="true">MC</div>
+          <div>
+            <h1>Mitaja Chakraborty</h1>
+            <p class="tagline">Sociologist working on gendered labour, precarity, and institutional life, with a focus on South Asia.</p>
+            <div class="contact-row">
+              <span>(+91) 9703490047</span>
+              <a href="mailto:mitaja.chakraborty@gmail.com">mitaja.chakraborty@gmail.com</a>
+              <a href="https://www.linkedin.com/in/mitaja-chakraborty-23349079" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile">
+      <div class="container">
+        <h2>Research Profile</h2>
+        <p>I am a sociologist working on gendered labour, precarity, and institutional life, with a focus on South Asia. My research explores how global capitalism, welfare regimes, and organisational practices shape worker subjectivities across industrial, informal, and academic labour contexts. Using ethnographic, archival, and institutional methods, I analyse labour as a material, affective, and political process.</p>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <h2>Education</h2>
+        <div class="entry">
+          <h3>Doctor of Philosophy in Sociology</h3>
+          <p class="meta">University of Hyderabad · Awarded November 2022</p>
+          <p><em>Thesis:</em> What makes garment(s) work: Gendered Labour and Networks of Struggle in the garment industry of Dhaka, Bangladesh</p>
+          <p class="meta">Supervisor: Professor Aparna Rayaprol</p>
+          <p>The thesis explored how the political subjectivities of migrant garment workers are shaped by their experiences of work and everyday life within the garment industry in a postcolonial, globalising economy such as Bangladesh. Focusing on both factory floors and everyday spaces, it recentered work and the workplace as crucial to workers’ aspirations for a dignified life beyond the confines of the factory.</p>
+        </div>
+        <div class="entry">
+          <h3>Master of Arts in Sociology</h3>
+          <p class="meta">University of Hyderabad · July 2014 · CGPA 8.13 / 10 · 76.25%</p>
+        </div>
+        <div class="entry">
+          <h3>Bachelor of Arts in Sociology</h3>
+          <p class="meta">Presidency College, University of Calcutta · May 2012 · 60%</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="interests">
+      <div class="container">
+        <h2>Research Interests</h2>
+        <div class="interests">
+          <span class="interest-tag">Social History of Labour</span>
+          <span class="interest-tag">Political Economy</span>
+          <span class="interest-tag">Social Reproduction</span>
+          <span class="interest-tag">Urban Informality</span>
+          <span class="interest-tag">Spatial Justice</span>
+          <span class="interest-tag">South Asian Studies</span>
+          <span class="interest-tag">Sociological Writing</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <div class="container">
+        <h2>Publications</h2>
+        <p class="label">Published</p>
+        <ul class="pub-list">
+          <li>
+            Chakraborty, M., &amp; Rayaprol, A. (2025). <strong>Mobilities at Work: Stories of Migration and Labour from the Industrial Belts of Dhaka</strong>. <em>Sociological Bulletin</em>, 74(4), 427–441.
+            <a href="https://doi.org/10.1177/00380229251349573" target="_blank" rel="noopener">doi.org/10.1177/00380229251349573</a>
+          </li>
+          <li>
+            Chakraborty, M., et al. (2019). <strong>Research Scholars Epistemological Predicament</strong>. <em>Economic and Political Weekly</em>, 54(23), 35–42. ISSN 0012-9976.
+          </li>
+          <li>
+            Chakraborty, M. (2019). <strong>Mapping the Anti-Sweatshop Movement Network in the RMG Industry of Bangladesh</strong>. In Dibyendu Ganguli (ed.) <em>Understanding Social Issues: Some Reflections Vol. II</em>. Pashchimbanga Anchalik Itihash O Loksanskriti Charcha Kendra: Kolkata. ISBN 978-93-88207-46-1.
+          </li>
+          <li>
+            Chakraborty, M. (2018). <strong>“শিল্প বাঁচলে শ্রমিক বাঁচবে”: But are the women garment workers of Bangladesh ‘thriving’?</strong> Groundxero, 12 August.
+            <a href="https://www.groundxero.in/2018/08/12/bangladesh-garment-workers/" target="_blank" rel="noopener">groundxero.in</a>
+          </li>
+        </ul>
+        <p class="label" style="margin-top: 1.5rem;">Book commentary</p>
+        <ul class="pub-list">
+          <li>
+            Chakraborty, M. (2024). <strong>Value and world making: Notes on the materiality and impossibility of global subjectivities</strong>. <em>Dialogues in Human Geography</em>, 15(1), 138–141.
+            <a href="https://doi.org/10.1177/20438206241289386" target="_blank" rel="noopener">doi.org/10.1177/20438206241289386</a>
+          </li>
+        </ul>
+        <p class="label" style="margin-top: 1.5rem;">Forthcoming</p>
+        <ul class="pub-list">
+          <li>
+            <strong>“Unraveling the Ideal Woman: militancy among garment workers”</strong> in Nandini Dhar (ed.) <em>New Gendered Radicalism at the Margins of the State and Empire</em>. Routledge (in press).
+          </li>
+        </ul>
+        <p class="label" style="margin-top: 1.5rem;">In preparation</p>
+        <ul class="pub-list">
+          <li><strong>“Historical Method and Digital Humanities in South Asia: A Roundtable Discussion”</strong> with Madhavi Jha (under review).</li>
+          <li><strong>“Assembling images: notes on the discursive framings of garment labour in the Bangladeshi garment industry.”</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="awards">
+      <div class="container">
+        <h2>Awards &amp; Fellowships</h2>
+        <ul class="award-list">
+          <li>
+            <strong>MSCA Postdoctoral Fellowships – Seal of Excellence</strong><br>
+            European Commission · 2026
+          </li>
+          <li>
+            <strong>Neil Davidson Postdoctoral Writing Fellowship</strong><br>
+            School of Social and Political Sciences, University of Glasgow · January 2025
+          </li>
+          <li>
+            <strong>Travel Grant</strong><br>
+            Indian Council for Social Science Research · April 2019
+          </li>
+          <li>
+            <strong>Senior Research Fellowship</strong><br>
+            University Grants Commission · April 2018
+          </li>
+          <li>
+            <strong>Junior Research Fellowship</strong><br>
+            University Grants Commission · April 2014
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <h2>Work Experience</h2>
+        <div class="entry">
+          <h3>Research Associate</h3>
+          <p class="meta">BITS Pilani, Hyderabad Campus · December 2025 – September 2026</p>
+          <ul>
+            <li>Worked on the seed grant project <em>Digital Rendering of Labour Mobilisations in Hyderabad, 1951–2021</em>, under the supervision of Dr. Madhavi Jha, Department of Humanities and Social Sciences.</li>
+            <li>Contributed to the development of the research design, including the formulation of research questions and approaches to archiving the historical trajectory of labour mobilisations in Hyderabad.</li>
+            <li>Conducted ethnographic fieldwork with organisational members from civil society and political organisations.</li>
+            <li>Contributed to the organisation and/or academic proceedings of a roundtable on digital humanities and historical method.</li>
+            <li>Contributed to a research publication emerging from the project.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <h3>Research Assistant</h3>
+          <p class="meta">Division of Sociological and Cultural Studies, School of Social and Political Sciences, University of Glasgow, UK · January – July 2025</p>
+          <ul>
+            <li>Drafted a journal manuscript on gendered labour and migration in the garment industry of Dhaka, currently in the final stages of revision after incorporating expert feedback.</li>
+            <li>Presented the research at the Socialist Movement Theory Research Network, University of Glasgow, and integrated feedback from the research community into the manuscript.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <h3>Visiting Assistant Professor</h3>
+          <p class="meta">School of Interwoven Arts and Sciences (SIAS), Krea University, Andhra Pradesh · July 2023 – October 2024</p>
+          <ul>
+            <li>Designed and instructed ‘Exploring the Social and the Historical,’ a discussion-based core course for 43 undergraduate students.</li>
+            <li>Delivered ‘Writing and Oral Communication,’ a writing-intensive core course across five batches averaging 16 students each.</li>
+            <li>Co-designed and instructed ‘Forms of Research Writing that Contribute New Knowledge’ for doctoral students.</li>
+            <li>Taught four courses per academic year across undergraduate and doctoral levels, with positive student evaluations.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <h3>Visiting Faculty</h3>
+          <p class="meta">National Law School of India University, Bengaluru · March – May 2024</p>
+          <ul>
+            <li>Designed and delivered ‘Labour, Value and World(s) of Work,’ an elective course for 18 final-year LLB students.</li>
+            <li>Integrated sociological and legal frameworks through class discussions on labour, requiring students to write a term paper re-evaluating a landmark judgement.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <h3>Postdoctoral Research Associate</h3>
+          <p class="meta">Indian Institute of Science Education and Research (IISER), Mohali · February 2022 – July 2023</p>
+          <ul>
+            <li>Worked under the supervision of Prof. Anu Sabhlok on the DST-funded project <em>Gender Advancement for Transforming Institutions (GATI)</em>.</li>
+            <li>Conducted ethnographic fieldwork at IISER Mohali to undertake a gender audit, examining gender-related experiences, institutional practices, and inequalities within STEM disciplines.</li>
+            <li>Engaged with institutional stakeholders and research participants; contributed to the self-assessment application for DST.</li>
+            <li>Worked within an international collaborative research initiative developed in collaboration with University College London (UCL), UK.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <h3>Research Assistant</h3>
+          <p class="meta">Gandhi Institute of Management and Technology (GITAM), Hyderabad</p>
+          <ul>
+            <li>Worked on the project “Mapping Vernacular Network of Ideas and Recovering the Ephemeral: Dalit Literature in Marathi and Bangla Little Magazines” under PI Dr. Sayantan Mondal and Co-PI Dr. Hiraman Jondhale Rahul.</li>
+            <li>Conducted fieldwork in districts of Kolkata, including preparing digital scans of Bengali periodicals from 1915 to 2010 and compiling metadata for the digital archive.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="memberships">
+      <div class="container">
+        <h2>Memberships</h2>
+        <ul class="award-list">
+          <li>Indian Sociological Society (ISS) – Life member</li>
+          <li>Research Committee 28 – Sociology of Everyday Life – ISS (5 years)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="talks">
+      <div class="container">
+        <h2>Invited Talks</h2>
+        <ul class="talk-list">
+          <li>Roundtable on “Locating Politics of Labour in Digital Futures and Archival Records” at the State of the Arts Symposium of Doing Research, Department of Humanities and Social Sciences, BITS-Pilani, Hyderabad, February 2026.</li>
+          <li>‘From Ideas to Impact: A three-day workshop on Academic Writing,’ Department of English and Other Languages, School of Humanities and Social Sciences, GITAM Hyderabad, August 2025.</li>
+          <li>‘Framing demands as a strategy: tracing histories of labour action in the industrial belts of Dhaka,’ Movements and Memory: South Asian Labour in Global History Workshop, University of Glasgow, May 2025.</li>
+          <li>‘Women at the crossroads of solidarities: from labour unions to NGO activism,’ panel ‘Queer Muslims, Gender and Sexuality between South and North: Bangladesh in International Contexts,’ School of Social and Political Sciences, University of Glasgow, May 2025.</li>
+          <li>‘Engaging the field: meaning making in the local activism spaces in Dhaka, Bangladesh,’ Socialist Theory and Movement Research Network, University of Glasgow, March 2025.</li>
+          <li>‘Researching Gendered Labour: Methods and Methodologies,’ Sociology Cafe for International Working Women’s Day Panel, University of Glasgow, March 2025.</li>
+          <li>‘Many lives of labour: an inquiry into methods of exploring work,’ International Conference on Celebrating 100 Years of Sociology in India, Department of Sociology, University of Hyderabad, April 2024.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="conferences">
+      <div class="container">
+        <h2>Conference Presentations</h2>
+        <ul class="talk-list">
+          <li>‘Life-making and meaning-making in the local activism spaces in Dhaka,’ Historical Materialism Athens 2025, Panteion University of Political and Social Sciences, Athens, Greece, April 2025.</li>
+          <li>‘Some Methodological Concerns: life-making and meaning making in the local garment activism spaces in Dhaka,’ Pluralising Social Reproduction Approaches, European Council of Political Research (Leuphana University, Lüneburg), March 2024.</li>
+          <li>‘Networks of care: work, labour and love in Dhaka,’ 64th Indian Society for Labour Economics Conference, School of Economics, University of Hyderabad, March 2024.</li>
+          <li>‘Encounters with the Global Capital: Discoursing Democracy and Labour Rights in the RMG Industry of Bangladesh,’ 1st Annual Conference of Indian Association for South Asian Studies, Centre for Alternative Studies in Social Sciences (CASSS), November 2020.</li>
+          <li>‘Mapping the Anti-Sweatshop Movement Network in the RMG Industry of Bangladesh,’ 5th International Conference of Indian Social Sciences and Humanities Congress 2019 – SAMAGAM 19, Jadavpur University, Kolkata, September 2019.</li>
+          <li>‘Solidarity Networks and Modes of Organising: Discoursing Gendered Labour in the RMG Industry of Bangladesh,’ 36th International Labour Process Conference 2019 – Fragmentations and Solidarities, University of Vienna, Austria, April 2019.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="languages">
+      <div class="container">
+        <h2>Language Proficiency</h2>
+        <p>Proficient in reading, writing and speaking in English, Bengali and Hindi.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Mitaja Chakraborty · <a href="mailto:mitaja.chakraborty@gmail.com">mitaja.chakraborty@gmail.com</a> · <a href="https://www.linkedin.com/in/mitaja-chakraborty-23349079" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+  </footer>
+</body>
+</html>
